@@ -32,4 +32,4 @@
 If `httpd` had only been started but not enabled on `ami-builder`, every new instance that `golden-asg` launched from `golden-web-v1` would boot with Apache stopped, so nothing would answer on port 80, the ALB health checks would fail, and the ASG would keep terminating and replacing those unhealthy instances instead of adding real capacity. This is because `systemctl start` only runs the service in the current session and an AMI saves the disk, not running processes; only `systemctl enable` writes the boot-time setting to disk, so the service starts automatically on every new server.
 
 ## Clean-Up Confirmation
-- [ ] `golden-asg`, `golden-lt`, `golden-alb`, `golden-tg`, AMI `golden-web-v1` (deregistered) and its snapshot, `app-sg`, `lb-sg`, `scale-igw`, and `scale-vpc` deleted.
+- [x] `golden-asg`, `golden-lt`, `golden-alb`, `golden-tg`, AMI `golden-web-v1` (deregistered) and its snapshot, `app-sg`, `lb-sg`, `scale-igw`, and `scale-vpc` deleted.
