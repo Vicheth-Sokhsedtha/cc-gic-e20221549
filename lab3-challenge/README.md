@@ -53,9 +53,7 @@ https://clab-datastore-865052398182.s3.us-east-1.amazonaws.com/public/index.html
 
 ✅ The object is accessible anonymously and renders successfully in a browser.
 
-![Public object access - browser view](images/03b-public-object1.png)
-
-![Public object access - object URL](images/03b-public-object2.png)
+![Public object access - browser view](images/03b-public-object.png)
 
 ### 3C — Private Object Test
 
